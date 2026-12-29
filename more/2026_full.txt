@@ -1287,7 +1287,7 @@ Germany: Manuel NEUER - Antonio RUEDIGER (110' Malick THIAW), Jonathan TAH, Josh
       Deniz UNDAV (63' Jamal MUSIALA [Y 115'])
 Paraguay: Orlando GILL - Juan Jose CACERES (99' Braian OJEDA),
       Junior ALONSO (120+2' Fabian BALBUENA), Jose CANALE, Gustavo GOMEZ [c] -
-      Miguel ALMIRON (121' Gustavo VELAZQUEZ), Andres CUBAS [Y 65'],
+      Miguel ALMIRON (91' Gustavo VELAZQUEZ), Andres CUBAS [Y 65'],
       Damian BOBADILLA (99' Antonio SANABRIA), Matias GALARZA [Y 117'] -
       Julio ENCISO (57' MAURICIO), Gabriel AVALOS (55' Gustavo CABALLERO)
 
@@ -1481,13 +1481,13 @@ Penalties:     Harry SOUTTAR (missed), 0-1 MAHMOUD SABER,
                Lucas HERRINGTON (missed), 2-4 HOSSAM ABDELMAGUID
 
 Australia: Patrick BEACH (119' Mathew RYAN) - Alessandro CIRCATI, Jordan BOS (46' Kai TREWIN),
-      Aziz BEHICH - Harry SOUTTAR [c], Lucas HERRINGTON, Connor METCALFE (121' Awer MABIL),
-      Aiden ONEILL (121' Paul OKON-ENGSTLER) - Jackson IRVINE,
+      Aziz BEHICH - Harry SOUTTAR [c], Lucas HERRINGTON, Connor METCALFE (91' Awer MABIL),
+      Aiden ONEILL (91' Paul OKON-ENGSTLER) - Jackson IRVINE,
       Nestory IRANKUNDA (74' Mohamed TOURE), Cristian VOLPATO (74' Ajdin HRUSTIC)
 Egypt: MOSTAFA SHOUBIR - YASSER IBRAHIM [Y 120'], MOHAMED HANY, RAMY RABIA,
       KARIM HAFEZ (80' TREZEGUET) - EMAM ASHOUR, MOSTAFA ZICO (67' Haissem HASSAN [Y 104']),
       HAMDY FATHY (67' HOSSAM ABDELMAGUID), MARAWAN ATTIA (120+1' MAHMOUD SABER) -
-      MOHAMED SALAH [c], OMAR MARMOUSH (116' HAMZA ABDELKARIM)
+      MOHAMED SALAH [c], OMAR MARMOUSH (106' HAMZA ABDELKARIM)
 
 Refs: Gustavo Tejera (URU)
 
@@ -1705,10 +1705,10 @@ Sat Jul 11 17:00 UTC-4 @ Miami Stadium, Miami, Att: 64478
       Jude BELLINGHAM 45+2', 93')
 
 Norway: Orjan NYLAND - Kristoffer AJER [Y 117'],
-      David MOLLER WOLFE (90' Marcus HOLMGREN PEDERSEN), Torbjorn HEGGEM (121' Leo OSTIGARD),
+      David MOLLER WOLFE (90' Marcus HOLMGREN PEDERSEN), Torbjorn HEGGEM (91' Leo OSTIGARD),
       Patrick BERG - Sander BERGE - Martin ODEGAARD [c],
       Andreas SCHJELDERUP (67' Antonio NUSA) - Alexander SORLOTH (67' Oscar BOBB),
-      Erling HAALAND (116' Jorgen STRAND LARSEN), Julian RYERSON (60' Fredrik AURSNES)
+      Erling HAALAND (106' Jorgen STRAND LARSEN), Julian RYERSON (60' Fredrik AURSNES)
 England: Jordan PICKFORD - Ezri KONSA (89' Morgan ROGERS), Nico OREILLY (86' Djed SPENCE),
       John STONES, Marc GUEHI - Declan RICE (46' Eberechi EZE), Elliot ANDERSON -
       Jude BELLINGHAM (111' Dan BURN), Harry KANE [c], Anthony GORDON (71' Reece JAMES) -
@@ -1723,10 +1723,10 @@ Sat Jul 11 20:00 UTC-5 @ Kansas City Stadium, Kansas City, Att: 69045
       Dan NDOYE 67')
 
 Argentina: Emiliano MARTINEZ - Nicolas TAGLIAFICO (78' Nico GONZALEZ), Lisandro MARTINEZ,
-      Cristian ROMERO (116' Nicolas OTAMENDI), Nahuel MOLINA (85' Gonzalo MONTIEL) -
+      Cristian ROMERO (106' Nicolas OTAMENDI), Nahuel MOLINA (85' Gonzalo MONTIEL) -
       Leandro PAREDES (110' Jose Manuel LOPEZ [Y 114']) -
       Rodrigo DE PAUL (85' Lautaro MARTINEZ [Y 98']), Alexis MAC ALLISTER,
-      Enzo FERNANDEZ (121' Thiago ALMADA [Y 97']) - Julian ALVAREZ, Lionel MESSI [c]
+      Enzo FERNANDEZ (91' Thiago ALMADA [Y 97']) - Julian ALVAREZ, Lionel MESSI [c]
 Switzerland: Gregor KOBEL - Nico ELVEDI, Manuel AKANJI, Ricardo RODRIGUEZ (90+5' Eray COEMERT),
       Denis ZAKARIA (96' Ardon JASHARI) - Remo FREULER (115' Ruben VARGAS),
       Granit XHAKA [c] - Djibril SOW (86' Silvan WIDMER), Fabian RIEDER (86' Miro MUHEIM),
